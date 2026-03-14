@@ -1,0 +1,3 @@
+tree_memory 509
+max_msg 3009
+max_partition 10009

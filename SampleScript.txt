@@ -1,0 +1,16 @@
+task 4
+number_of_bootstrap_replications 100
+select_enumeration_algorithm 3
+use_suggested_settings false
+minimum_msg_size 3
+number_of_msg_iterations 2
+min_msg_size_increment 5
+single_trial true
+simulation_type 4
+number_of_loci 4
+alleles_per_locus 6
+clear_sibling_group_sizes 
+add_sibling_group_sizes 2 5
+add_sibling_group_sizes 3 4
+go
+save_genotype_chart sampleData.txt
