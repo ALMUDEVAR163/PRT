@@ -1,3 +1,5 @@
+NOTE: *.HLP files are no longer supported by WINDOWS 11. The MSG_APP_DOC.pdf file contains all contents of the MSG_APP_DOC.HLP file. 
+
 PRT ver 2.22 
 ============
 
